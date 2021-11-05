@@ -51,7 +51,7 @@ See [Test suite configuration](#test-suite-configuration).
 
 ### How are outputs compared?
 
-**TL;DR:** The comparison routine is more or less equivalent to a program that reads the program's output from the `stdin` and compares it against correct values.
+**TL;DR:** The comparison routine is more or less equivalent to a C++ program that reads the program's output from the `stdin` via iostreams and compares it against correct values.
 
 The key concepts in scold are the **lexeme** and the **lexeme type**. Lexeme is a string consisting of printable characters or a single newline. The program's output and the test's answer are parsed and turned into a sequence of lexemes while discarding all whitespaces, tabs, etc. between them.
 
