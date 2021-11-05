@@ -146,7 +146,7 @@ Answer:
 edcba\n
 ```
 
-When the program exceeds the default time limit or the one specified by the user (see [Specifying time limit](#specifying-time-limit)), the program is terminated and the test is failed. Nor the output, nor the `stderr` are shown.
+When the program exceeds the default time limit or the one specified by the user (see [Specifying time limit](#specifying-time-limit)), the program is terminated and the test is failed. The output or the `stderr` are shown, if they contain anything.
 
 #### `IE`: Internal error
 
